@@ -12,7 +12,10 @@ I still start with the problem: what goes wrong, how often, and who notices firs
 
 ## Selected work
 
-**Try one now:** the [lead reply agent](https://thebamms.github.io/lead-reply-agent/) scores an enquiry, drafts the reply and waits for you to approve it. It runs in your browser with sample data.
+**Try one now, in your browser, with sample data:**
+
+- [Lead reply agent](https://thebamms.github.io/lead-reply-agent/): scores an enquiry, drafts the reply and waits for you to approve it.
+- [AI approval gate](https://thebamms.github.io/ai-approval-gate/): lets an AI agent do the small jobs and stops it before the risky ones.
 
 <table>
 <tr>
