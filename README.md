@@ -12,7 +12,7 @@ I still start with the problem: what goes wrong, how often, and who notices firs
 
 ## Selected work
 
-**Try one now:** the [lead reply agent](https://ayobamms.github.io/lead-reply-agent/) scores an enquiry, drafts the reply and waits for you to approve it. It runs in your browser with sample data.
+**Try one now:** the [lead reply agent](https://thebamms.github.io/lead-reply-agent/) scores an enquiry, drafts the reply and waits for you to approve it. It runs in your browser with sample data.
 
 <table>
 <tr>
@@ -85,6 +85,6 @@ My client code is in private repositories, so these link to the case studies. Cl
 
 <!-- activity:end -->
 
-![Profile views](https://komarev.com/ghpvc/?username=ayobamms&label=Profile+views&color=4D6B00&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=thebamms&label=Profile+views&color=4D6B00&style=flat-square)
 
 I work remotely with clients worldwide. [Send an enquiry](https://thebamms.com/contact) or [read the blog](https://thebamms.com/blog).

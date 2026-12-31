@@ -15,7 +15,7 @@ const res = await fetch("https://api.github.com/graphql", {
   headers: { authorization: `bearer ${process.env.GITHUB_TOKEN}`, "content-type": "application/json" },
   body: JSON.stringify({
     query: `query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}`,
-    variables: { login: process.env.LOGIN ?? "ayobamms" },
+    variables: { login: process.env.LOGIN ?? "thebamms" },
   }),
 });
 const body = await res.json();
