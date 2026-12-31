@@ -74,6 +74,13 @@ My client code is in private repositories, so these link to the case studies. Cl
 ## Activity
 
 <!-- activity:start -->
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" width="100%" alt="Chart of my GitHub contributions for each week of the past year">
+</picture>
+</p>
+
 <!-- activity:end -->
 
 ![Profile views](https://komarev.com/ghpvc/?username=ayobamms&label=Profile+views&color=4D6B00&style=flat-square)
